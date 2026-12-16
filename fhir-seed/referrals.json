@@ -1,0 +1,190 @@
+[
+  {
+    "patient_fhir_id": "peninsula-003",
+    "practice": "peninsula",
+    "reason": "Lip swelling and hives within minutes of eating peanut. No breathing difficulty. Adrenaline autoinjector prescribed. Please confirm and advise.",
+    "status": "sent",
+    "urgency": null,
+    "days_ago": 3,
+    "wheals": null
+  },
+  {
+    "patient_fhir_id": "peninsula-004",
+    "practice": "peninsula",
+    "reason": "Recurrent hives over the last 11 weeks, settling within a day. No clear trigger. Please assess and advise on testing.",
+    "status": "completed",
+    "urgency": "routine",
+    "days_ago": 48,
+    "wheals": {
+      "SPT-CAT": 0,
+      "SPT-DOG": 0,
+      "SPT-HDM": 1,
+      "SPT-GRASS": 0
+    }
+  },
+  {
+    "patient_fhir_id": "peninsula-005",
+    "practice": "peninsula",
+    "reason": "Itchy rash on hands since starting a new job. Please consider patch testing.",
+    "status": "declined",
+    "urgency": null,
+    "days_ago": 28,
+    "wheals": null
+  },
+  {
+    "patient_fhir_id": "peninsula-018",
+    "practice": "peninsula",
+    "reason": "Persistent sneezing and blocked nose most mornings, worse in spring. Not controlled with intranasal steroid. Please assess for aeroallergen sensitisation.",
+    "status": "completed",
+    "urgency": "soon",
+    "days_ago": 11,
+    "wheals": {
+      "SPT-CAT": 0,
+      "SPT-DOG": 0,
+      "SPT-HDM": 0,
+      "SPT-GRASS": 7
+    }
+  },
+  {
+    "patient_fhir_id": "peninsula-022",
+    "practice": "peninsula",
+    "reason": "Persistent sneezing and blocked nose most mornings, worse in spring. Not controlled with intranasal steroid. Please assess for aeroallergen sensitisation.",
+    "status": "accepted",
+    "urgency": "routine",
+    "days_ago": 47,
+    "wheals": null
+  },
+  {
+    "patient_fhir_id": "peninsula-024",
+    "practice": "peninsula",
+    "reason": "Persistent sneezing and blocked nose most mornings, worse in spring. Not controlled with intranasal steroid. Please assess for aeroallergen sensitisation.",
+    "status": "booked",
+    "urgency": "routine",
+    "days_ago": 32,
+    "wheals": null
+  },
+  {
+    "patient_fhir_id": "peninsula-029",
+    "practice": "peninsula",
+    "reason": "Asthma with seasonal flares. Wondering about allergic triggers at home.",
+    "status": "completed",
+    "urgency": "soon",
+    "days_ago": 25,
+    "wheals": {
+      "SPT-CAT": 1,
+      "SPT-DOG": 2,
+      "SPT-HDM": 7,
+      "SPT-GRASS": 4
+    }
+  },
+  {
+    "patient_fhir_id": "rhodesbay-003",
+    "practice": "rhodesbay",
+    "reason": "Lip swelling and hives within minutes of eating peanut. No breathing difficulty. Adrenaline autoinjector prescribed. Please confirm and advise.",
+    "status": "completed",
+    "urgency": "routine",
+    "days_ago": 26,
+    "wheals": {
+      "SPT-CAT": 1,
+      "SPT-DOG": 1,
+      "SPT-HDM": 0,
+      "SPT-GRASS": 2
+    }
+  },
+  {
+    "patient_fhir_id": "rhodesbay-004",
+    "practice": "rhodesbay",
+    "reason": "Persistent sneezing and blocked nose most mornings, worse in spring. Not controlled with intranasal steroid. Please assess for aeroallergen sensitisation.",
+    "status": "completed",
+    "urgency": "routine",
+    "days_ago": 34,
+    "wheals": {
+      "SPT-CAT": 0,
+      "SPT-DOG": 2,
+      "SPT-HDM": 0,
+      "SPT-GRASS": 0
+    }
+  },
+  {
+    "patient_fhir_id": "rhodesbay-007",
+    "practice": "rhodesbay",
+    "reason": "Eczema flares despite emollients and topical steroids. Family asks about allergy testing.",
+    "status": "sent",
+    "urgency": null,
+    "days_ago": 3,
+    "wheals": null
+  },
+  {
+    "patient_fhir_id": "rhodesbay-012",
+    "practice": "rhodesbay",
+    "reason": "Persistent sneezing and blocked nose most mornings, worse in spring. Not controlled with intranasal steroid. Please assess for aeroallergen sensitisation.",
+    "status": "booked",
+    "urgency": "routine",
+    "days_ago": 57,
+    "wheals": null
+  },
+  {
+    "patient_fhir_id": "rhodesbay-014",
+    "practice": "rhodesbay",
+    "reason": "Lip swelling and hives within minutes of eating peanut. No breathing difficulty. Adrenaline autoinjector prescribed. Please confirm and advise.",
+    "status": "accepted",
+    "urgency": "soon",
+    "days_ago": 9,
+    "wheals": null
+  },
+  {
+    "patient_fhir_id": "ryderoad-002",
+    "practice": "ryderoad",
+    "reason": "Eczema flares despite emollients and topical steroids. Family asks about allergy testing.",
+    "status": "sent",
+    "urgency": null,
+    "days_ago": 3,
+    "wheals": null
+  },
+  {
+    "patient_fhir_id": "ryderoad-003",
+    "practice": "ryderoad",
+    "reason": "Persistent sneezing and blocked nose most mornings, worse in spring. Not controlled with intranasal steroid. Please assess for aeroallergen sensitisation.",
+    "status": "completed",
+    "urgency": "routine",
+    "days_ago": 21,
+    "wheals": {
+      "SPT-CAT": 1,
+      "SPT-DOG": 0,
+      "SPT-HDM": 2,
+      "SPT-GRASS": 3
+    }
+  },
+  {
+    "patient_fhir_id": "ryderoad-005",
+    "practice": "ryderoad",
+    "reason": "Lip swelling and hives within minutes of eating peanut. No breathing difficulty. Adrenaline autoinjector prescribed. Please confirm and advise.",
+    "status": "booked",
+    "urgency": "routine",
+    "days_ago": 17,
+    "wheals": null
+  },
+  {
+    "patient_fhir_id": "ryderoad-011",
+    "practice": "ryderoad",
+    "reason": "Persistent sneezing and blocked nose most mornings, worse in spring. Not controlled with intranasal steroid. Please assess for aeroallergen sensitisation.",
+    "status": "declined",
+    "urgency": null,
+    "days_ago": 34,
+    "wheals": null
+  },
+  {
+    "patient_fhir_id": "ryderoad-014",
+    "practice": "ryderoad",
+    "reason": "Itchy rash on hands since starting a new job. Please consider patch testing.",
+    "status": "completed",
+    "urgency": "routine",
+    "days_ago": 23,
+    "wheals": {
+      "SPT-CAT": 1,
+      "SPT-DOG": 0,
+      "SPT-HDM": 0,
+      "SPT-GRASS": 0
+    }
+  }
+]

@@ -17,6 +17,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "faker>=40.69.0",
     "pytest==8.*",
     "pytest-django==4.*",
 ]
