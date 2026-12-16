@@ -47,6 +47,7 @@ class Organisation(models.Model):
     KIND_CHOICES = [("gp", "GP clinic"), ("specialist", "Specialist clinic")]
     name = models.CharField(max_length=200)
     kind = models.CharField(max_length=20, choices=KIND_CHOICES)
+    fhir_id = models.CharField(max_length=64, blank=True)  # e.g peninsula
 
     def __str__(self):
         return self.name
